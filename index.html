@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luxe Unisex Salon | Haircuts, Braids, Beauty &amp; Barbering</title>
+  <meta name="description" content="Luxe Unisex Salon: haircuts, braids, colouring, beard trims, nails and kids' cuts for men, women and kids. Prices in UGX. Book your appointment online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="top-bar">
+    <div class="container">
+      <span>&#128205; Plot 12, Main Street, Kampala</span>
+      <span>&#10024; Walk-ins Welcome</span>
+      <span>&#128222; <a href="tel:+256700000000">+256 700 000 000</a></span>
+    </div>
+  </div>
+
+  <!-- ============ HEADER / MENU ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo"><span class="emblem">&#9986;</span><span>LUXE<small>Unisex Salon</small></span></a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main menu">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#stylists">Stylists</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#book">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#book" class="btn btn-small hide-mobile">Book Appointment</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Look good. Feel confident.</p>
+          <h1>More than a cut. <br>It&rsquo;s a <span>lifestyle.</span></h1>
+          <p>Precision cuts, beautiful braids and timeless style for men, women and kids &mdash; crafted by professionals who care.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn">Book Appointment</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
+          </div>
+          <p class="rating"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.9</b> (500+ Reviews)</p>
+        </div>
+        <div class="hero-photo"><img src="hero.jpg" alt="Client with a fresh haircut and styled beard"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" aria-label="Why choose us">
+      <div class="container features-grid">
+        <div><span>&#9986;</span><h4>Expert Stylists</h4><p>Skilled and experienced professionals</p></div>
+        <div><span>&#129524;</span><h4>Premium Products</h4><p>Top quality products for the best results</p></div>
+        <div><span>&#129532;</span><h4>Clean &amp; Hygienic</h4><p>We keep the highest standards of hygiene</p></div>
+        <div><span>&#127941;</span><h4>Satisfaction Guaranteed</h4><p>Your satisfaction is our priority</p></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section container">
+      <p class="eyebrow center">Our services</p>
+      <h2 class="title">Services We Offer</h2>
+      <div class="filters" role="group" aria-label="Filter services">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="men">Men</button>
+        <button class="filter" data-filter="women">Women</button>
+        <button class="filter" data-filter="kids">Kids</button>
+      </div>
+      <div class="service-grid">
+        <article class="service" data-category="men">
+          <img src="svc-haircut.jpg" alt="Men&rsquo;s Haircut">
+          <div class="svc-body">
+            <span class="icon">✂</span>
+            <h3>Men&rsquo;s Haircut</h3>
+            <p>Classic cuts and fades tailored to your style</p>
+            <strong>UGX 15,000</strong>
+            <a href="#book" class="svc-link" data-service="Men's Haircut">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="men">
+          <img src="svc-beard.jpg" alt="Beard Trim">
+          <div class="svc-body">
+            <span class="icon">🪒</span>
+            <h3>Beard Trim</h3>
+            <p>Sharp beard shaping and grooming</p>
+            <strong>UGX 10,000</strong>
+            <a href="#book" class="svc-link" data-service="Beard Trim">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="men">
+          <img src="svc-shave.jpg" alt="Hot Towel Shave">
+          <div class="svc-body">
+            <span class="icon">🧖</span>
+            <h3>Hot Towel Shave</h3>
+            <p>Relaxing straight razor shave</p>
+            <strong>UGX 15,000</strong>
+            <a href="#book" class="svc-link" data-service="Hot Towel Shave">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="kids">
+          <img src="svc-kids.jpg" alt="Kids Haircut">
+          <div class="svc-body">
+            <span class="icon">👦</span>
+            <h3>Kids Haircut</h3>
+            <p>Stylish cuts for kids and teens</p>
+            <strong>UGX 10,000</strong>
+            <a href="#book" class="svc-link" data-service="Kids Haircut">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="men women">
+          <img src="svc-design.jpg" alt="Hair Design">
+          <div class="svc-body">
+            <span class="icon">⭐</span>
+            <h3>Hair Design</h3>
+            <p>Custom designs and line-ups</p>
+            <strong>UGX 10,000+</strong>
+            <a href="#book" class="svc-link" data-service="Hair Design">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="men women kids">
+          <img src="svc-wash.jpg" alt="Hair Wash &amp; Treatment">
+          <div class="svc-body">
+            <span class="icon">💧</span>
+            <h3>Hair Wash &amp; Treatment</h3>
+            <p>Refresh with a premium hair wash</p>
+            <strong>UGX 8,000</strong>
+            <a href="#book" class="svc-link" data-service="Hair Wash & Treatment">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="women">
+          <img src="svc-braids.svg" alt="Braids &amp; Styling">
+          <div class="svc-body">
+            <span class="icon">💇</span>
+            <h3>Braids &amp; Styling</h3>
+            <p>Braids, twists, weaves and updos</p>
+            <strong>UGX 50,000+</strong>
+            <a href="#book" class="svc-link" data-service="Braids & Styling">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="women">
+          <img src="svc-colour.svg" alt="Hair Colouring">
+          <div class="svc-body">
+            <span class="icon">🎨</span>
+            <h3>Hair Colouring</h3>
+            <p>Full colour, highlights and touch-ups</p>
+            <strong>UGX 80,000+</strong>
+            <a href="#book" class="svc-link" data-service="Hair Colouring">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="service" data-category="women">
+          <img src="svc-nails.svg" alt="Manicure &amp; Pedicure">
+          <div class="svc-body">
+            <span class="icon">💅</span>
+            <h3>Manicure &amp; Pedicure</h3>
+            <p>Nail care, polish and finishing</p>
+            <strong>UGX 20,000+</strong>
+            <a href="#book" class="svc-link" data-service="Manicure & Pedicure">Book now &rarr;</a>
+          </div>
+        </article>
+      </div>
+      <p class="center"><a href="#pricing" class="btn btn-dark">View Full Price List</a></p>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="container about-wrap">
+      <div class="about">
+        <div class="about-img"><img src="about.jpg" alt="Inside the salon with styling chairs and warm lights"></div>
+        <div class="about-text">
+          <p class="eyebrow">About us</p>
+          <h2>Precision. Style. Confidence.</h2>
+          <p>At Luxe Unisex Salon we believe a great hairstyle is more than a service &mdash; it&rsquo;s an experience. Our team combines skill, passion and attention to detail to deliver looks that make you feel your best, whether you come in for a fresh fade, braids, colour or a full pamper.</p>
+          <ul class="stats">
+            <li><strong>10+</strong> Years experience</li>
+            <li><strong>50K+</strong> Happy clients</li>
+            <li><strong>15+</strong> Expert stylists</li>
+            <li><strong>4.9</strong> Client rating</li>
+          </ul>
+          <a href="#book" class="btn btn-small">Book a visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STYLISTS ============ -->
+    <section id="stylists" class="section container">
+      <p class="eyebrow center">Meet the team</p>
+      <h2 class="title">Our Stylists</h2>
+      <div class="team-grid">
+        <article class="stylist"><div class="avatar">B</div><h3>Brian</h3><p class="role">Master Barber</p><p>Fades, beard work and hot towel shaves</p></article>
+        <article class="stylist"><div class="avatar">S</div><h3>Sarah</h3><p class="role">Colour Specialist</p><p>Colouring, highlights and treatments</p></article>
+        <article class="stylist"><div class="avatar">G</div><h3>Grace</h3><p class="role">Braids &amp; Styling</p><p>Braids, weaves, updos and finishing</p></article>
+        <article class="stylist"><div class="avatar">P</div><h3>Peter</h3><p class="role">Kids &amp; Men&rsquo;s Cuts</p><p>Patient, friendly cuts for the whole family</p></article>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section id="pricing" class="section container">
+      <p class="eyebrow center">Price list</p>
+      <h2 class="title">Simple, Fair Pricing</h2>
+      <div class="price-grid">
+        <div class="price-card"><h3>Men</h3><ul><li><span>Haircut</span><b>UGX 15,000</b></li><li><span>Beard trim</span><b>UGX 10,000</b></li><li><span>Hot towel shave</span><b>UGX 15,000</b></li><li><span>Haircut + beard</span><b>UGX 22,000</b></li><li><span>Hair design / line-up</span><b>UGX 10,000+</b></li><li><span>Hair wash</span><b>UGX 8,000</b></li></ul></div>
+        <div class="price-card"><h3>Women</h3><ul><li><span>Wash &amp; blow-dry</span><b>UGX 25,000</b></li><li><span>Haircut &amp; style</span><b>UGX 30,000</b></li><li><span>Braids / twists</span><b>UGX 50,000+</b></li><li><span>Hair colouring</span><b>UGX 80,000+</b></li><li><span>Treatment / relaxer</span><b>UGX 60,000+</b></li><li><span>Manicure</span><b>UGX 20,000</b></li><li><span>Pedicure</span><b>UGX 30,000</b></li><li><span>Facial</span><b>UGX 40,000</b></li></ul></div>
+        <div class="price-card"><h3>Kids</h3><ul><li><span>Boys haircut</span><b>UGX 10,000</b></li><li><span>Girls haircut</span><b>UGX 12,000</b></li><li><span>Kids braids</span><b>UGX 25,000+</b></li><li><span>Hair wash</span><b>UGX 6,000</b></li></ul></div>
+      </div>
+      <p class="note center">All prices are in Uganda Shillings (UGX). A &ldquo;+&rdquo; means the price depends on hair length and style.</p>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section id="reviews" class="section container">
+      <p class="eyebrow center">What our clients say</p>
+      <h2 class="title">Happy Clients</h2>
+      <div class="review-grid">
+        <blockquote><img src="client1.jpg" alt="Client James"><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;Best cut in town! Always consistent and professional. Love the vibe and the results.&rdquo;<cite>&ndash; James T.</cite></blockquote>
+        <blockquote><img src="client2.jpg" alt="Client Michael"><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;Clean fades, great service and friendly barbers. Highly recommended!&rdquo;<cite>&ndash; Michael R.</cite></blockquote>
+        <blockquote><span class="avatar small">A</span><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;My braids lasted weeks and the team was so gentle. I bring my kids here too.&rdquo;<cite>&ndash; Aisha N.</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING / CONTACT ============ -->
+    <section id="book" class="section container contact">
+      <div>
+        <p class="eyebrow">Book &amp; contact</p>
+        <h2>Book Your Appointment</h2>
+        <p>Choose a service, pick a day and time, and we&rsquo;ll confirm by phone or WhatsApp. Walk-ins are always welcome.</p>
+        <ul class="contact-list">
+          <li><strong>Address:</strong> Plot 12, Main Street, Kampala, Uganda</li>
+          <li><strong>Phone / WhatsApp:</strong> <a href="tel:+256700000000">+256 700 000 000</a></li>
+          <li><strong>Email:</strong> <a href="mailto:info@luxesalon.com">info@luxesalon.com</a></li>
+          <li><strong>Open:</strong> Mon&ndash;Sun, 8:00 am &ndash; 8:00 pm</li>
+        </ul>
+      </div>
+      <!-- Netlify forms: submissions appear in your Netlify dashboard -->
+      <form name="booking" method="POST" data-netlify="true" class="booking-form">
+        <input type="hidden" name="form-name" value="booking">
+        <label>Full name <input type="text" name="name" required></label>
+        <label>Phone number <input type="tel" name="phone" required></label>
+        <label>Service
+          <select name="service" id="service-select" required>
+            <option value="">Choose a service</option>
+            <option>Men's Haircut</option><option>Beard Trim</option><option>Hot Towel Shave</option>
+            <option>Kids Haircut</option><option>Hair Design</option><option>Hair Wash &amp; Treatment</option>
+            <option>Braids &amp; Styling</option><option>Hair Colouring</option><option>Manicure &amp; Pedicure</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Date <input type="date" name="date" id="date-input" required></label>
+          <label>Time <input type="time" name="time" required></label>
+        </div>
+        <label>Notes (optional) <textarea name="notes" rows="3"></textarea></label>
+        <button type="submit" class="btn">Request Appointment</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="emblem">&#9986;</span><span>LUXE<small>Unisex Salon</small></span></a>
+        <p class="tagline">Precision cuts. Premium service. Timeless style.</p>
+        <div class="social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">TT</a><a href="#" aria-label="YouTube">&#9654;</a></div>
+      </div>
+      <div><h4>Quick Links</h4><a href="#about">About Us</a><a href="#services">Services</a><a href="#stylists">Stylists</a><a href="#pricing">Pricing</a><a href="#book">Contact</a></div>
+      <div><h4>Services</h4><a href="#services">Haircuts</a><a href="#services">Beard Trim</a><a href="#services">Braids &amp; Styling</a><a href="#services">Hair Colouring</a><a href="#services">Nails</a></div>
+      <div><h4>Contact Us</h4><p class="small">Plot 12, Main Street, Kampala</p><p class="small"><a href="tel:+256700000000">+256 700 000 000</a></p><p class="small">info@luxesalon.com</p><p class="small">Mon&ndash;Sun: 8am &ndash; 8pm</p></div>
+      <div>
+        <h4>Newsletter</h4>
+        <p class="small">Subscribe to get updates and exclusive offers.</p>
+        <form class="newsletter" name="newsletter" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="newsletter">
+          <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
+          <button type="submit" class="btn btn-smasll">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright container">&copy; <span id="year">2026</span> Luxe Unisex Salon. All prices in UGX. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
